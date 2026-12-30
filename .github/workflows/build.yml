@@ -2,11 +2,10 @@ name: Build
 
 on:
   workflow_dispatch:
-  # Pushes to main and dev are built, verified and tested by the Release workflow.
+  # Pushes to main are built, verified and tested by the Release workflow.
   pull_request:
     branches:
       - main
-      - dev
 
 jobs:
   build:
