@@ -1,3 +1,10 @@
+# [0.12.0](https://github.com/piko-org/piko-patches-library/compare/v0.11.1...v0.12.0) (2026-12-30)
+
+
+### Features
+
+* **settings:** Add URI input kind ([40a830d](https://github.com/piko-org/piko-patches-library/commit/40a830d796f443ca9c9edb96470647428bcc98c3))
+
 ## [0.11.1](https://github.com/piko-org/piko-patches-library/compare/v0.11.0...v0.11.1) (2026-12-30)
 
 
