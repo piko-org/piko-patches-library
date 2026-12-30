@@ -1,3 +1,10 @@
+## [0.11.1](https://github.com/piko-org/piko-patches-library/compare/v0.11.0...v0.11.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* reject non-trivial getters and keep sheets open on Backspace ([04e58d9](https://github.com/piko-org/piko-patches-library/commit/04e58d90f26691df264a7ccffee6ae4b54ba9756))
+
 # [0.11.0](https://github.com/piko-org/piko-patches-library/compare/v0.10.0...v0.11.0) (2026-12-30)
 
 
