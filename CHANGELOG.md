@@ -1,3 +1,25 @@
+# [0.11.0](https://github.com/piko-org/piko-patches-library/compare/v0.10.0...v0.11.0) (2026-12-30)
+
+
+### Bug Fixes
+
+* bump morphe-bytecode to 0.1.5 ([88555dd](https://github.com/piko-org/piko-patches-library/commit/88555ddc2075d6f1654a6340611753b1515895ba))
+* **lint:** discover nested .mpe extension files ([6328673](https://github.com/piko-org/piko-patches-library/commit/63286731b0fe6f119d2254f45d6492f41a1a30f2))
+* **settings:** align utility calls with Morphe 2 runtime ([81152d9](https://github.com/piko-org/piko-patches-library/commit/81152d97810cad35163fd6ccdb751df9f7180c71))
+* update to Morphe Patcher 2.3.0 ([92ccbc0](https://github.com/piko-org/piko-patches-library/commit/92ccbc01b52a124000ac28d4f624f4ef8425e670))
+
+
+### Features
+
+* add type-based call argument and toString helpers ([b95c13c](https://github.com/piko-org/piko-patches-library/commit/b95c13cba57b71c59cad4854071f03ce145fcdb9))
+* **settings:** Simplify settingStrings DSL, align preference value layout, and upgrade to AGP 9.5.3 ([983b865](https://github.com/piko-org/piko-patches-library/commit/983b8655b03a7c3dfe067d8bb9f95f3ae748cdce))
+* Support Morphe Patcher 2.4.0 ([2f01f3d](https://github.com/piko-org/piko-patches-library/commit/2f01f3d8456d23e175a70b29a9bd6ba9c4902b91))
+
+
+### Performance Improvements
+
+* **resources:** parallelize raw XML resource patching for Morphe Patcher 2.3.0 ([3342cad](https://github.com/piko-org/piko-patches-library/commit/3342cad01280fb8e1c2d45af8fc1512dfd55e20b))
+
 # [0.11.0-dev.2](https://github.com/crimera/piko-patches-library/compare/v0.11.0-dev.1...v0.11.0-dev.2) (2026-12-21)
 
 
