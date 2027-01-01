@@ -1,3 +1,10 @@
+## [0.12.1](https://github.com/piko-org/piko-patches-library/compare/v0.12.0...v0.12.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* follow outlined helpers when resolving toString fields ([b9fb770](https://github.com/piko-org/piko-patches-library/commit/b9fb770950b5c0fcc3f15538918cfcc2f8b90bd8))
+
 # [0.12.0](https://github.com/piko-org/piko-patches-library/compare/v0.11.1...v0.12.0) (2026-12-30)
 
 
